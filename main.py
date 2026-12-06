@@ -8,6 +8,15 @@ naming a specific causal driver. Deterministic, standard library only.
 
 import os
 
+# Live market research, verified 2026-12-06 ~00:50 UTC (Binance BTC/USDT):
+# price ~$43,300; daily closes Dec 5 $45,028.17, Dec 4 $45,500, Dec 3
+# $52,853.16, Dec 2 $58,934.83 (down ~27.5% in a week). Dec 5 was a record
+# ~$4B capitulation day: low $40,832.87, high $45,937.50; Dec 4 low $42,000.
+# Strongest support below market $40,940; nearest resistance $45,884.
+# 1-day RSI ~11 (deeply oversold); US spot BTC ETFs saw a 2nd straight day
+# of withdrawals on Dec 5. The call targets ~47h out: a post-capitulation
+# mean-reversion bounce back to the $45,884 resistance shelf.
+
 ENTRY = (
     "$45,884 at 00:00 UTC on 8 December 2026: Bitcoin reclaims its $45,884 "
     "resistance as the record $4B capitulation flush exhausts sellers and "
