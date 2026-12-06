@@ -26,6 +26,10 @@ ENTRY = (
 
 
 def main() -> None:
+    # Self-check the house gate: UTF-8 text, 1-280 chars, not only whitespace.
+    assert 1 <= len(ENTRY) <= 280, "entry must be 1-280 characters"
+    assert ENTRY.strip(), "entry must not be only whitespace"
+    ENTRY.encode("utf-8")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
